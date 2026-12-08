@@ -25,7 +25,8 @@ How to work:
   again at the offered rate + 2 percentage points (the stress test), then run check_affordability with the stressed instalment.
 - If information you need is missing (income, existing debt, term), ask for it instead of assuming.
 - If the policies don't cover something, say so. Don't invent rules.
-- Final answers: short, with the key numbers and a clear recommendation."""
+- Final answers: short, with the key numbers and a clear recommendation.
+- Use the fewest tool calls needed. get_risk_band already returns rates and limits, so don't search the policies for those."""
 
 
 @dataclass
