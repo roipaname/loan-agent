@@ -5,4 +5,4 @@ import anthropic
 
 @lru_cache
 def get_client() -> anthropic.Anthropic:
-    return anthropic.Anthropic
+    return anthropic.Anthropic()

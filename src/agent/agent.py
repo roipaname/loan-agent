@@ -63,6 +63,7 @@ def run_agent(
             tools=TOOLS,
             messages=messages,
         )
+
         result.llm_calls += 1
         result.input_tokens += response.usage.input_tokens
         result.output_tokens += response.usage.output_tokens

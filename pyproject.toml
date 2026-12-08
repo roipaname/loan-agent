@@ -1,7 +1,7 @@
 [project]
 name = "loan-agent"
 version = "0.1.0"
-description = "Add your description here"
+description = "Tool-using loan advisor agent built on the Claude API, with RAG over lending policies"
 readme = "README.md"
 authors = [
     { name = "roipaname", email = "roipaname@gmail.com" }
@@ -20,12 +20,5 @@ dependencies = [
 ]
 
 [tool.uv]
+package = false
 required-environments = ["sys_platform == 'darwin' and platform_machine == 'x86_64'"]
-dependencies = []
-
-[project.scripts]
-loan-agent = "loan_agent:main"
-
-[build-system]
-requires = ["uv_build>=0.13.1,<0.14.0"]
-build-backend = "uv_build"

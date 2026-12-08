@@ -115,6 +115,7 @@ TOOLS = [
         "description": "Search Fynbos Lending's policy documents. Use for any question about rules, "
         "eligibility, fees, documents, hardship or procedures. Returns excerpts with ids to cite.",
         "input_schema": {
+            "type": "object",
             "properties": {
                 "query": {"type": "string", "description": "What to look up"}
             },
@@ -182,7 +183,7 @@ REGISTRY = {
 }
 
 
-def run_tool(name: str, args: dict) -> tuple(dict, bool):
+def run_tool(name: str, args: dict) -> tuple[dict, bool]:
     func = REGISTRY.get(name)
     if not func:
         return {"error": f"Unknown tool {name}"}, True
